@@ -1,10 +1,13 @@
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import joblib
 
 # Load model and encoder
-model = joblib.load("emotion_model.pkl")
-label_encoder = joblib.load("label_encoder.pkl")
+ARTIFACTS = Path(__file__).resolve().parent
+model = joblib.load(ARTIFACTS / "emotion_model.pkl")
+label_encoder = joblib.load(ARTIFACTS / "label_encoder.pkl")
 
 st.set_page_config(
     page_title="Social Media Insights",
@@ -85,21 +88,9 @@ if st.button("Predict Emotion"):
 
 st.markdown("---")
 
-st.subheader("Research Findings")
-
-st.write("""
-✅ Instagram interactions are predominantly linked to happiness.
-
-✅ Twitter and WhatsApp show higher levels of anger and sadness.
-
-✅ Moderate engagement correlates with positive emotional states.
-
-✅ Excessive engagement may contribute to anxiety.
-
-✅ XGBoost achieved approximately 98% classification accuracy.
-""")
-
-st.markdown("---")
+st.caption(
+    "Model predictions are illustrative and depend on the training data and inputs."
+)
 
 st.subheader("Technologies Used")
 
