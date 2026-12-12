@@ -1,0 +1,365 @@
+{
+  "cleanedRows": 1245,
+  "uniqueProfiles": 261,
+  "emotions": [
+    "Anger",
+    "Anxiety",
+    "Boredom",
+    "Happiness",
+    "Neutral",
+    "Sadness"
+  ],
+  "emotionCounts": [
+    31,
+    45,
+    36,
+    54,
+    51,
+    44
+  ],
+  "byPlatform": [
+    {
+      "key": "Facebook",
+      "total": 47,
+      "counts": [
+        0,
+        14,
+        9,
+        0,
+        16,
+        8
+      ]
+    },
+    {
+      "key": "Instagram",
+      "total": 70,
+      "counts": [
+        3,
+        7,
+        1,
+        46,
+        7,
+        6
+      ]
+    },
+    {
+      "key": "LinkedIn",
+      "total": 33,
+      "counts": [
+        1,
+        4,
+        18,
+        0,
+        7,
+        3
+      ]
+    },
+    {
+      "key": "Snapchat",
+      "total": 26,
+      "counts": [
+        0,
+        7,
+        0,
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "key": "Telegram",
+      "total": 18,
+      "counts": [
+        2,
+        2,
+        3,
+        0,
+        7,
+        4
+      ]
+    },
+    {
+      "key": "Twitter",
+      "total": 48,
+      "counts": [
+        18,
+        5,
+        5,
+        3,
+        6,
+        11
+      ]
+    },
+    {
+      "key": "WhatsApp",
+      "total": 19,
+      "counts": [
+        7,
+        6,
+        0,
+        2,
+        4,
+        0
+      ]
+    }
+  ],
+  "byGender": [
+    {
+      "key": "Female",
+      "total": 102,
+      "counts": [
+        17,
+        16,
+        7,
+        28,
+        16,
+        18
+      ]
+    },
+    {
+      "key": "Male",
+      "total": 86,
+      "counts": [
+        12,
+        14,
+        18,
+        17,
+        12,
+        13
+      ]
+    },
+    {
+      "key": "Non-binary",
+      "total": 73,
+      "counts": [
+        2,
+        15,
+        11,
+        9,
+        23,
+        13
+      ]
+    }
+  ],
+  "byUsageBand": [
+    {
+      "key": "Under 60",
+      "total": 39,
+      "counts": [
+        0,
+        5,
+        11,
+        1,
+        11,
+        11
+      ]
+    },
+    {
+      "key": "60 to 89",
+      "total": 92,
+      "counts": [
+        12,
+        19,
+        22,
+        3,
+        24,
+        12
+      ]
+    },
+    {
+      "key": "90 to 119",
+      "total": 60,
+      "counts": [
+        16,
+        11,
+        2,
+        4,
+        11,
+        16
+      ]
+    },
+    {
+      "key": "120 to 149",
+      "total": 28,
+      "counts": [
+        3,
+        5,
+        0,
+        11,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "150 or more",
+      "total": 42,
+      "counts": [
+        0,
+        5,
+        1,
+        35,
+        1,
+        0
+      ]
+    }
+  ],
+  "byAgeBand": [
+    {
+      "key": "21 to 24",
+      "total": 71,
+      "counts": [
+        9,
+        6,
+        4,
+        10,
+        27,
+        15
+      ]
+    },
+    {
+      "key": "25 to 29",
+      "total": 112,
+      "counts": [
+        12,
+        31,
+        15,
+        20,
+        15,
+        19
+      ]
+    },
+    {
+      "key": "30 to 35",
+      "total": 78,
+      "counts": [
+        10,
+        8,
+        17,
+        24,
+        9,
+        10
+      ]
+    }
+  ],
+  "meansByEmotion": [
+    {
+      "emotion": "Anger",
+      "age": 28.0,
+      "dailyUsageMinutes": 91.5,
+      "postsPerDay": 3.7,
+      "likesPerDay": 36.0,
+      "commentsPerDay": 16.9,
+      "messagesPerDay": 23.4
+    },
+    {
+      "emotion": "Anxiety",
+      "age": 27.4,
+      "dailyUsageMinutes": 93.7,
+      "postsPerDay": 3.1,
+      "likesPerDay": 38.9,
+      "commentsPerDay": 14.2,
+      "messagesPerDay": 23.5
+    },
+    {
+      "emotion": "Boredom",
+      "age": 30.2,
+      "dailyUsageMinutes": 67.4,
+      "postsPerDay": 1.8,
+      "likesPerDay": 17.2,
+      "commentsPerDay": 7.3,
+      "messagesPerDay": 14.9
+    },
+    {
+      "emotion": "Happiness",
+      "age": 28.3,
+      "dailyUsageMinutes": 149.4,
+      "postsPerDay": 5.7,
+      "likesPerDay": 73.6,
+      "commentsPerDay": 23.6,
+      "messagesPerDay": 31.6
+    },
+    {
+      "emotion": "Neutral",
+      "age": 25.5,
+      "dailyUsageMinutes": 80.1,
+      "postsPerDay": 2.7,
+      "likesPerDay": 26.5,
+      "commentsPerDay": 9.7,
+      "messagesPerDay": 18.5
+    },
+    {
+      "emotion": "Sadness",
+      "age": 26.4,
+      "dailyUsageMinutes": 83.3,
+      "postsPerDay": 3.2,
+      "likesPerDay": 31.6,
+      "commentsPerDay": 12.3,
+      "messagesPerDay": 22.0
+    }
+  ],
+  "meansByPlatform": [
+    {
+      "platform": "Facebook",
+      "age": 25.9,
+      "dailyUsageMinutes": 71.1,
+      "postsPerDay": 2.1,
+      "likesPerDay": 19.2,
+      "commentsPerDay": 8.3,
+      "messagesPerDay": 17.1
+    },
+    {
+      "platform": "Instagram",
+      "age": 28.2,
+      "dailyUsageMinutes": 149.7,
+      "postsPerDay": 5.7,
+      "likesPerDay": 74.2,
+      "commentsPerDay": 22.9,
+      "messagesPerDay": 32.3
+    },
+    {
+      "platform": "LinkedIn",
+      "age": 29.6,
+      "dailyUsageMinutes": 61.5,
+      "postsPerDay": 1.7,
+      "likesPerDay": 14.1,
+      "commentsPerDay": 5.7,
+      "messagesPerDay": 13.9
+    },
+    {
+      "platform": "Snapchat",
+      "age": 26.3,
+      "dailyUsageMinutes": 87.3,
+      "postsPerDay": 2.8,
+      "likesPerDay": 29.9,
+      "commentsPerDay": 12.0,
+      "messagesPerDay": 21.8
+    },
+    {
+      "platform": "Telegram",
+      "age": 28.6,
+      "dailyUsageMinutes": 76.7,
+      "postsPerDay": 2.7,
+      "likesPerDay": 27.6,
+      "commentsPerDay": 11.2,
+      "messagesPerDay": 21.1
+    },
+    {
+      "platform": "Twitter",
+      "age": 26.5,
+      "dailyUsageMinutes": 85.5,
+      "postsPerDay": 3.5,
+      "likesPerDay": 34.2,
+      "commentsPerDay": 15.8,
+      "messagesPerDay": 21.6
+    },
+    {
+      "platform": "WhatsApp",
+      "age": 28.2,
+      "dailyUsageMinutes": 89.2,
+      "postsPerDay": 3.2,
+      "likesPerDay": 38.3,
+      "commentsPerDay": 14.6,
+      "messagesPerDay": 22.6
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": "xgb-2026-12-12",
+  "trainedOn": "2026-12-12",
+  "library": "xgboost 3.4.1",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "random_state": 42
+  },
+  "trees": 600,
+  "cleanedRows": 1245,
+  "uniqueProfiles": 261,
+  "evaluation": {
+    "protocol": "5x repeated stratified 5-fold cross-validation on de-duplicated profiles",
+    "accuracy": 0.6957,
+    "accuracyStd": 0.076,
+    "macroF1": 0.7205,
+    "majorityBaseline": 0.2069,
+    "chance": 0.1667,
+    "duplicateSplitAccuracy": 0.9598,
+    "perClass": [
+      {
+        "emotion": "Anger",
+        "precision": 0.6765,
+        "recall": 0.7419,
+        "f1": 0.7077,
+        "support": 31
+      },
+      {
+        "emotion": "Anxiety",
+        "precision": 0.8571,
+        "recall": 0.6667,
+        "f1": 0.75,
+        "support": 45
+      },
+      {
+        "emotion": "Boredom",
+        "precision": 0.7368,
+        "recall": 0.7778,
+        "f1": 0.7568,
+        "support": 36
+      },
+      {
+        "emotion": "Happiness",
+        "precision": 0.75,
+        "recall": 0.8333,
+        "f1": 0.7895,
+        "support": 54
+      },
+      {
+        "emotion": "Neutral",
+        "precision": 0.7037,
+        "recall": 0.7451,
+        "f1": 0.7238,
+        "support": 51
+      },
+      {
+        "emotion": "Sadness",
+        "precision": 0.625,
+        "recall": 0.5682,
+        "f1": 0.5952,
+        "support": 44
+      }
+    ],
+    "confusionMatrix": [
+      [
+        23,
+        2,
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        30,
+        4,
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        28,
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        1,
+        1,
+        45,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        4,
+        3,
+        38,
+        4
+      ],
+      [
+        4,
+        1,
+        1,
+        4,
+        9,
+        25
+      ]
+    ]
+  },
+  "featureImportance": [
+    {
+      "feature": "likesPerDay",
+      "share": 0.2116
+    },
+    {
+      "feature": "dailyUsageMinutes",
+      "share": 0.1892
+    },
+    {
+      "feature": "age",
+      "share": 0.1807
+    },
+    {
+      "feature": "platform",
+      "share": 0.1322
+    },
+    {
+      "feature": "messagesPerDay",
+      "share": 0.1115
+    },
+    {
+      "feature": "postsPerDay",
+      "share": 0.0703
+    },
+    {
+      "feature": "commentsPerDay",
+      "share": 0.0694
+    },
+    {
+      "feature": "gender",
+      "share": 0.0352
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --plane: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f1f1ee;
+  --ink: #191919;
+  --ink-2: #666666;
+  --line: #e7e7e7;
+  --line-strong: #c2c2c2;
+  --ring: rgba(11, 11, 11, 0.1);
+  --focus: #257de0;
+  --warning-ink: #8a5a00;
+  --warning-surface: #fff6de;
+
+  /* Emotion colours: fixed slots, validated for colour-blind separation. */
+  --emotion-sadness: #257de0;
+  --emotion-anger: #f47230;
+  --emotion-neutral: #00b894;
+  --emotion-happiness: #f2a600;
+  --emotion-anxiety: #ee7fac;
+  --emotion-boredom: #008a17;
+
+  /* Sequential ramp for magnitude (heatmap, importance). */
+  --seq-0: #f3f8fe;
+  --seq-1: #cce3fd;
+  --seq-2: #9dc8f7;
+  --seq-3: #6aabf1;
+  --seq-4: #257de0;
+  --seq-5: #1757ac;
+  --seq-6: #0e3d7e;
+  --seq-bar: #257de0;
+  --seq-ink-hi: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plane: #0b0b0b;
+  --surface: #191919;
+  --surface-2: #232323;
+  --ink: #efefef;
+  --ink-2: #9c9c9c;
+  --line: #303030;
+  --line-strong: #474747;
+  --ring: rgba(255, 255, 255, 0.1);
+  --focus: #6aabf1;
+  --warning-ink: #fbb315;
+  --warning-surface: #2a2210;
+
+  --emotion-sadness: #338ced;
+  --emotion-anger: #e76624;
+  --emotion-neutral: #00a888;
+  --emotion-happiness: #d28e05;
+  --emotion-anxiety: #e24d8b;
+  --emotion-boredom: #0aac23;
+
+  --seq-0: #1d2733;
+  --seq-1: #0e3d7e;
+  --seq-2: #1757ac;
+  --seq-3: #2370cd;
+  --seq-4: #338ced;
+  --seq-5: #6aabf1;
+  --seq-6: #b6d5f8;
+  --seq-bar: #338ced;
+  --seq-ink-hi: #0b0b0b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane: #0b0b0b;
+    --surface: #191919;
+    --surface-2: #232323;
+    --ink: #efefef;
+    --ink-2: #9c9c9c;
+    --line: #303030;
+    --line-strong: #474747;
+    --ring: rgba(255, 255, 255, 0.1);
+    --focus: #6aabf1;
+    --warning-ink: #fbb315;
+    --warning-surface: #2a2210;
+
+    --emotion-sadness: #338ced;
+    --emotion-anger: #e76624;
+    --emotion-neutral: #00a888;
+    --emotion-happiness: #d28e05;
+    --emotion-anxiety: #e24d8b;
+    --emotion-boredom: #0aac23;
+
+    --seq-0: #1d2733;
+    --seq-1: #0e3d7e;
+    --seq-2: #1757ac;
+    --seq-3: #2370cd;
+    --seq-4: #338ced;
+    --seq-5: #6aabf1;
+    --seq-6: #b6d5f8;
+    --seq-bar: #338ced;
+  --seq-ink-hi: #0b0b0b;
+  }
+}
+
+@theme inline {
+  --color-plane: var(--plane);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ring: var(--ring);
+  --color-focus: var(--focus);
+  --color-warning-ink: var(--warning-ink);
+  --color-warning-surface: var(--warning-surface);
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+  background: var(--plane);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Range inputs: thin track, solid thumb, same in both themes. */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line-strong);
+}
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line-strong);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
